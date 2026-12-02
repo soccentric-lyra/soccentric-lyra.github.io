@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soccentric-lyra.github.io/sitemap.xml
