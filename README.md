@@ -7,3 +7,7 @@ The page is generated, together with the nine Linux platform sites, by `site/gen
 The previous interactive site (slides, screen captures and recorded boot logs) is kept at the `classic-site` tag of this repository.
 
 MIT licensed.
+
+## License
+
+Dual licensed: AGPL-3.0-only ([LICENSE](LICENSE)) or a [proprietary license](LICENSE-PROPRIETARY.md). Third-party code keeps its own license.
