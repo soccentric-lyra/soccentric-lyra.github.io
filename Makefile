@@ -21,3 +21,18 @@ help:
 	@echo "  make build   Print a no-op build message"
 	@echo "  make clean   Print a no-op clean message"
 	@echo "  make help    Show this help"
+
+# Standard fleet targets: every repository exposes setup/build/test/lint.
+.PHONY: setup
+setup:
+	@echo "soccentric-lyra.github.io: not applicable: this repository has no setup step."
+
+# Standard fleet targets: every repository exposes setup/build/test/lint.
+.PHONY: test
+test:
+	@echo "soccentric-lyra.github.io: not applicable: this repository has no test step."
+
+# Standard fleet targets: every repository exposes setup/build/test/lint.
+.PHONY: lint
+lint:
+	@echo "soccentric-lyra.github.io: not applicable: this repository has no lint step."
