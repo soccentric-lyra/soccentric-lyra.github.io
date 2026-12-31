@@ -27,12 +27,10 @@ help:
 setup:
 	@echo "soccentric-lyra.github.io: not applicable: this repository has no setup step."
 
-# Standard fleet targets: every repository exposes setup/build/test/lint.
 .PHONY: test
 test:
 	@echo "soccentric-lyra.github.io: not applicable: this repository has no test step."
 
-# Standard fleet targets: every repository exposes setup/build/test/lint.
 .PHONY: lint
 lint:
 	@echo "soccentric-lyra.github.io: not applicable: this repository has no lint step."
