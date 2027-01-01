@@ -1,12 +1,35 @@
 # soccentric-lyra.github.io
 
-Project site for Lyra, the SOCCENTRIC open-source platform for the STM32F767ZI microcontroller: https://soccentric-lyra.github.io/
+Source of the Lyra project site, published with GitHub Pages at https://soccentric-lyra.github.io/. It introduces Lyra, links to the public repositories of [soccentric-lyra](https://github.com/soccentric-lyra), and has 10 pages for specific industries.
 
-The page is generated, together with the nine Linux platform sites, by `site/gen_site.py` in the private project-managers repository, so all ten share one layout. Edit it there, not here.
+## Preview
 
-The previous interactive site (slides, screen captures and recorded boot logs) is kept at the `classic-site` tag of this repository.
+The site is plain HTML, CSS and JavaScript with no build step:
 
-MIT licensed.
+```bash
+git clone https://github.com/soccentric-lyra/soccentric-lyra.github.io.git
+cd soccentric-lyra.github.io
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000. The contact form is loaded from soccentric.com, so it needs internet access.
+
+## Making changes
+
+These pages are generated, together with the sites of the other SOCCENTRIC platforms, from a private repository. Direct edits here are overwritten the next time the site is generated. To report a mistake, open an issue.
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `index.html` | Main page |
+| `industries/` | Industry pages |
+| `404.html` | Page for unknown addresses |
+| `style.css`, `contact.js` | Styling and the contact dialog |
+| `assets/`, `fonts/` | Images and fonts |
+| `robots.txt`, `sitemap.xml` | Search engine files |
+
+`make build`, `make test` and `make lint` only print a notice.
 
 ## License
 
